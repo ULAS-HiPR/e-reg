@@ -15,3 +15,10 @@ preserves how it changes.
   can own, and the open questions (as Open rows in `decisions.md`).
 - Owner: Kione. Helpers: Anav.
 - Discussion lives in the e-reg post in Discord's avionics-projects forum.
+
+## 28 December 2026: new dates, and PROP no longer from Churro
+
+- The power line said Churro's PROP branch. Since 14 December PROP leaves the 2S actuator pack through its own fuse,
+  in the harness (Ogma2 D-14Dec.10).
+- The timeline now matches the avionics page on Notion: schematics reviewed by 5 January, boards laid out by
+  19 January, design review on 2 February, order on 15 February, boards in hand around 8 March.

@@ -123,7 +123,7 @@ owner's agreement and a row in both repositories.
 | With | What | Ogma2 decision |
 | --- | --- | --- |
 | Fajita | Its own CAN link to Fajita. Never on bus 1, which stays Burrito–Fajita. Fajita can vent whatever the e-reg does. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
-| Churro | Its valve servo takes power from Churro's PROP branch, through Fajita (proposed in D-21Nov.10, not decided). | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
+| 2S actuator pack | Its valve servo takes power from the pack's PROP feed, through Fajita (proposed in D-21Nov.10, not decided). PROP doesn't pass through Churro. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
 | Burrito | None. It sits inside propulsion's boundary. | — |
 
 ## External rules
@@ -141,10 +141,12 @@ Appendix E1 if it powers a propellant valve; LV-0300–0320 if it carries its ow
 | Milestone | Date |
 | --- | --- |
 | Requirements captured | 14 December 2026 |
-| Schematics reviewed | 28 December 2026 |
-| PCBs laid out and ordered | 11 January 2027 |
-| Boards in hand | 1 February 2027 |
-| Testing, firmware and integration | from 1 February 2027 |
+| Schematics reviewed | 5 January 2027 |
+| PCBs laid out | 19 January 2027 |
+| Design review | 2 February 2027 |
+| PCBs ordered | 15 February 2027 |
+| Boards in hand | 8 March 2027 |
+| Testing, firmware and integration | from 8 March 2027 |
 | All electronics on one table | 3 weeks before the integrated vehicle |
 
 From the [Electronics page](https://app.notion.com/p/3c8cc5f72fe28092aaf7dc3baacb4f67)'s avionics timeline.
