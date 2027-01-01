@@ -29,3 +29,5 @@ preserves how it changes.
   link each (Ogma2 D-31Dec.3). It saves a chip on Fajita and three wires through the nitrous tank's cable pipe.
 - For the board: a second CAN connector on the same three lines, and a 120 Ω that's fitted on the last e-reg only. Both
   e-regs stay one design.
+- Later the same day: what an e-reg's valve does when it stops hearing Fajita is only settled for the pad, where it
+  closes. In flight a closed valve starves the engine, so James says what it does there (Ogma2 D-31Dec.3).

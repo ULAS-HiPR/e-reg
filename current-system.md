@@ -57,7 +57,7 @@ Pressure regulation system for the propulsion subsystem: It has a board beside t
 - Fajita is the main propulsion controller
 - Both e-regs share one CAN line to Fajita (Ogma2 D-31Dec.3): Fajita, then the nitrous tank's e-reg, then the fuel tank's
 - Each e-reg has two CAN connectors on the same three lines, one in and one out. Only the last board on the line has the 120 Ω
-- An e-reg that stops hearing Fajita makes itself safe: its valve closes. What its vents do is still James's to say
+- An e-reg that stops hearing Fajita makes itself safe. On the pad its valve closes. What its valve does in flight, and what its vents do, is still James's to say
 - Independent from main flight computer
 
 ### Fajita sends
