@@ -55,7 +55,9 @@ Pressure regulation system for the propulsion subsystem: It has a board beside t
 
 ## Connection to Fajita
 - Fajita is the main propulsion controller
-- Both E-regs are connected through a CAN link
+- Both e-regs share one CAN line to Fajita (Ogma2 D-31Dec.3): Fajita, then the nitrous tank's e-reg, then the fuel tank's
+- Each e-reg has two CAN connectors on the same three lines, one in and one out. Only the last board on the line has the 120 Ω
+- An e-reg that stops hearing Fajita makes itself safe: its valve closes. What its vents do is still James's to say
 - Independent from main flight computer
 
 ### Fajita sends
@@ -122,7 +124,7 @@ owner's agreement and a row in both repositories.
 
 | With | What | Ogma2 decision |
 | --- | --- | --- |
-| Fajita | Its own CAN link to Fajita. Never on bus 1, which stays Burrito–Fajita. Fajita can vent whatever the e-reg does. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
+| Fajita | One CAN line that both e-regs share, on Fajita's second CAN port. Never on bus 1, which stays Burrito–Fajita. Fajita can vent whatever the e-reg does. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-31Dec.3](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
 | 2S actuator pack | Its valve servo takes power from the pack's PROP feed, through Fajita (proposed in D-21Nov.10, not decided). PROP doesn't pass through Churro. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
 | Burrito | None. It sits inside propulsion's boundary. | — |
 

@@ -22,3 +22,10 @@ preserves how it changes.
   in the harness (Ogma2 D-14Dec.10).
 - The timeline now matches the avionics page on Notion: schematics reviewed by 5 January, boards laid out by
   19 January, design review on 2 February, order on 15 February, boards in hand around 8 March.
+
+## 1 January 2027: both e-regs on one CAN line
+
+- Agreed on 31 December by Seán, Serafina and Kione: the two e-regs share Fajita's second CAN port instead of having a
+  link each (Ogma2 D-31Dec.3). It saves a chip on Fajita and three wires through the nitrous tank's cable pipe.
+- For the board: a second CAN connector on the same three lines, and a 120 Ω that's fitted on the last e-reg only. Both
+  e-regs stay one design.
