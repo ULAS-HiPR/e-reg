@@ -125,7 +125,7 @@ owner's agreement and a row in both repositories.
 | With | What | Ogma2 decision |
 | --- | --- | --- |
 | Fajita | One CAN line that both e-regs share, on Fajita's second CAN port. Never on bus 1, which stays Burrito–Fajita. Fajita can vent whatever the e-reg does. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-31Dec.3](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
-| 2S actuator pack | Its valve servo takes power from the pack's PROP feed, through Fajita (proposed in D-21Nov.10, not decided). PROP doesn't pass through Churro. | [D-21Nov.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md), [D-14Dec.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md) |
+| 2S actuator pack | Two inputs (proposed, D-1Jan.1 here): the key's wire for the valve's servo, and the board's own fused wire for everything else, the two vents included. Their + never meet on the board. Neither passes through Fajita or Churro. | [D-14Dec.10](https://github.com/ULAS-HiPR/Ogma2/blob/main/decisions.md); Fajita's D-29Dec.1 and D-30Dec.1, in its [pull request 1](https://github.com/ULAS-HiPR/fajita/pull/1) |
 | Burrito | None. It sits inside propulsion's boundary. | — |
 
 ## External rules

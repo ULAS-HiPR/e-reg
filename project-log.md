@@ -31,3 +31,12 @@ preserves how it changes.
   e-regs stay one design.
 - Later the same day: what an e-reg's valve does when it stops hearing Fajita is only settled for the pad, where it
   closes. In flight a closed valve starves the engine, so James says what it does there (Ogma2 D-31Dec.3).
+
+## 1 January 2027: two power inputs
+
+- Serafina's valve power page (Fajita's pull request 1) puts each e-reg's valve on the wire with the key, and its two vents
+  on the board's own wire. Kione agreed to that on 1 January. So each board has two power inputs: D-1Jan.1, for her to
+  move to Decided.
+- Proposed on the same page: after a restart, an e-reg never shuts a vent until Fajita tells it to, because with the key
+  out people may be standing beside it. Whether it may open one by itself is James's to say. So is whether the vents are
+  servos at all.
